@@ -1,0 +1,187 @@
+Role Summary (Read This Carefully)
+
+We are looking for an AI Generalist who can build functional outcomes, not just experiment with tools. This role sits at the intersection of:
+
+ Personalized AI agents
+
+ Vibe coding and rapid product prototyping
+
+ AI-driven creative production (images, videos, short &long form content)
+
+ Business-useful automation
+
+You will design, assemble, and deploy AI-powered systems that actually get used. If you only know how to “try tools”, this role is not for you. If you enjoy making things work end-to-end, this role is for you. Key Responsibilities
+
+Build Personalized AI Agents
+ Design task-specific AI agents (research, ops, marketing, internal tools)
+
+ Configure system prompts, memory, retrieval, and tool usage Customize agents per user, role, or workflow
+
+ Handle failure cases, hallucination control, and guardrails
+
+Outcome expected:
+
+Agents that solve real problems, not demo toys.
+
+Vibe Coding & Rapid Product Prototyping
+ Use AI-assisted coding to build:
+
+o Internal tools
+
+o Landing pages
+
+o Dashboards
+
+o Lightweight apps
+
+ Convert ideas into working prototypes fast
+
+ Stitch APIs, workflows, and AI logic into usable products
+
+Outcome expected:
+
+Working prototypes, not Figma-only concepts.
+
+AI-Driven Image & Video Creation
+ Generate realistic images and videos using AI
+
+ Create:
+
+o Short-form content (Reels, Shorts, Ads)
+
+o Long-form content (Explainers, brand videos)
+
+ Maintain visual consistency across assets
+
+ Translate brand intent into AI-generated visuals
+
+Outcome expected:
+
+Content that looks deployable, not “AI-ish”.
+
+Marketing & Creative AI Applications
+ Use AI for:
+
+o Ad creatives
+
+o Landing page visuals
+
+o Social media content
+
+o Campaign experiments
+
+ Collaborate with marketing and content teams
+
+ Iterate fast based on performance feedback
+
+Outcome expected:
+
+Faster creative cycles with measurable improvement.
+
+AI Tool Integration & Automation
+ Combine AI tools with workflows (content, ops, research)  Automate repetitive tasks intelligently
+
+ Build reliable, explainable automations (not brittle hacks)
+
+Outcome expected:
+
+AI systems that don’t break every week. Must-Have Skills (Non-Negotiable)
+
+ Strong curiosity and hands-on mindset
+
+ Comfortable using AI tools daily (not just academically)
+
+ Basic understanding of:
+
+o How LLMs work
+
+o Prompt structuring
+
+o Context, memory, retrieval  Ability to:
+
+o Learn tools fast
+
+o Debug when outputs are wrong
+
+o Improve quality iteratively
+
+Nice-to-Have (Big Advantage)
+
+ Basic coding knowledge (JS / Python / no-code platforms)
+
+ Experience with:
+
+o AI image or video tools
+
+o Automation tools
+
+o APIs
+
+ Prior side projects using AI (personal, freelance, college, hackathons)
+
+What We Care About More Than Degrees We value:
+
+ Proof of execution
+
+ Side projects
+
+ Experiments that actually shipped
+
+ Curiosity + discipline
+
+ Ability to explain why something works or fails
+
+We don’t care much about:
+
+ Fancy resumes
+
+ AI certificates
+
+ Buzzword stacking
+
+How Success Is Measured (First 6 Months)
+
+ Can independently build AI agents for real tasks
+
+ Can ship working prototypes quickly
+
+ Can generate usable creative assets with AI
+
+ Can improve output quality with iteration
+
+ Can explain trade-offs, limitations, and failures clearly
+
+Who Should NOT Apply
+
+ People looking for “AI exposure”
+
+ People who only follow tutorials
+
+ People afraid to break things
+
+ People who want purely research roles
+
+Growth Path
+
+This role can grow into:
+
+ AI Product Builder
+
+ AI Automation Engineer
+
+ Creative AI Lead
+
+ Applied AI Architect
+
+Job Types: Full-time, Permanent
+
+Pay: ₹30,000.00 - ₹45,000.00 per month
+
+Benefits:
+
+Cell phone reimbursement
+Health insurance
+Internet reimbursement
+Paid sick time
+Work Location: In person
+

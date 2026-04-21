@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+*.pyc
+
+# Node
+node_modules/
+.next/
+dist/
+build/
+.turbo/
+
+# Env + secrets
+.env
+.env.local
+.env.*.local
+*.pem
+
+# Storage (per-job artifacts, can regenerate)
+backend/storage/
+
+# IDEs
+.vscode/
+.idea/
+.claude/
+*.swp
+.DS_Store
+
+# Logs
+*.log
+/tmp/ddr-*
